@@ -1,7 +1,7 @@
 'use client';
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Coffee, Droplets, Cup } from 'lucide-react';
+import { Coffee, Droplets, CupSoda } from 'lucide-react';
 
 const steps = [
   {
@@ -21,7 +21,7 @@ const steps = [
     number: '02',
   },
   {
-    icon: Cup,
+    icon: CupSoda,
     title: 'Savour',
     subtitle: 'The Moment',
     description:
